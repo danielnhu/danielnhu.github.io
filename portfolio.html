@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daniel Hu</title>
+  <link rel="stylesheet" href="assets/styles/styles.css">
+</head>
+<body>
+  <header>
+    <p class="site-title">Daniel Hu</p>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="resume.html">R&eacute;sum&eacute;</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="other.html">Other</a>
+    </nav>
+  </header>
+
+  <main class="portfolio">
+    <h1>Portfolio</h1>
+
+    <!-- THE DOWNLOAD BUTTON IS DISABLED -->
+
+    <!--
+    <a class="download-button" href="assets/files/daniel-hu-portfolio-12-08-2026.pdf" download>
+      Download PDF version &#10515;
+    </a>
+    -->
+
+    <!-- ALL THE THUMBNAIL PREVIEWS GO HERE -->
+
+    <div class="gallery">
+      <button class="gallery-item" commandfor="annealing-fixture" command="show-modal">
+        <img src="assets/portfolio/annealing-fixture/annealing-fixture-thumbnail.png">
+        <h2>Filament Annealing Fixture, Dec 2026</h2>
+      </button>
+
+      <button class="gallery-item" commandfor="SENT-specimen" command="show-modal">
+        <img src="assets/portfolio/SENT-specimen/SENT-specimen-thumbnail.jpg">
+        <h2>SENT Specimen, Aug 2026</h2>
+      </button>
+
+      <button class="gallery-item" commandfor="struct-anal-final" command="show-modal">
+        <img src="assets/portfolio/struct-anal-final/struct-anal-final-thumbnail.png">
+        <h2>ENGN 1300 Final Project, May 2026</h2>
+      </button>
+
+      <button class="gallery-item" commandfor="steering-rack-mount" command="show-modal">
+        <img src="assets/portfolio/steering-rack-mount/steering-rack-mount-thumbnail.png">
+        <h2>Steering Rack Mount, Nov 2025</h2>
+      </button>
+    </div>
+  </main>
+
+  <!-- ALL THE DETAILED PROJECT INFORMATION GOES HERE -->
+
+  <dialog class="portfolio-modal" id="annealing-fixture">
+    <button class="modal-close" commandfor="annealing-fixture" command="close" aria-label="Close">
+      &times;
+    </button>
+
+    <div class="modal-content">
+      <h2>Filament Annealing Fixture</h2>
+
+      <p>To study the properties of the filament material itself in fused deposition modeling, it was necessary to straighten out rolled up filament specimens. We achieved this in a 34-inch tall oven by building a vertically mounted fixture. Glass sheathing of the gauge length allowed for future accelerated aging, although this design idea is preliminary. </p>
+
+      <div class="img-row" style="--row-height: 40vw;">
+        <img src="assets/portfolio/annealing-fixture/annealing-fixture-real.png">
+        <img src="assets/portfolio/annealing-fixture/annealing-fixture-fig1.png">
+        <img src="assets/portfolio/annealing-fixture/annealing-fixture-fig2.png">
+      </div>
+
+      <p><a href="assets/portfolio/annealing-fixture/annealing-fixture-full-drawing.pdf" download>Full assembly drawing &#10515; (PDF)</a></p>
+      <p><a href="assets/portfolio/annealing-fixture/annealing-fixture-tubing-unit-drawing.pdf" download>Tubing unit drawing &#10515; (PDF)</a></p>
+      <p><a href="assets/portfolio/annealing-fixture/annealing-fixture.zip" download>Original model files &#10515; (ZIP)</a></p>
+    </div>
+  </dialog>
+
+  <dialog class="portfolio-modal" id="SENT-specimen">
+    <button class="modal-close" commandfor="SENT-specimen" command="close" aria-label="Close">
+      &times;
+    </button>
+
+    <div class="modal-content">
+      <h2>Single-Edged Notched Tensile (SENT) Specimen</h2>
+
+      <p>To study the fracture properties of additively manufactured polymers, I led the development of a pre-notched specimen (for conveniently manufacturing hundreds of samples). The geometry was made to be compatible with ASTM D638 Type V tensile specimens, the other geometry we use. </p>
+
+      <div class="two-col">
+        <img src="assets/portfolio/SENT-specimen/ABS.png">
+        <img src="assets/portfolio/SENT-specimen/T2000.png">
+      </div>
+
+      <p>FDM materials: Ultimaker ABS, Nylon </p>
+      <p>ABS materials: FormLabs Rigid 10K, Tough 2000</p>
+      <p>I had to balance multiple design considerations and constraints. We successfully minimized problems such as stringing, infill inconsistency, elephant's foot, and layer shear. </p>
+
+      <div class="img-row" style="--row-height: 30vw;">
+        <img src="assets/portfolio/SENT-specimen/SENT-fig1.png">
+        <img src="assets/portfolio/SENT-specimen/SENT-fig2.jpg">
+      </div>
+
+      <img src="assets/portfolio/SENT-specimen/SENT-fig3.jpg">
+
+      <p><a href="assets/portfolio/SENT-specimen/SENT-specimen-development.pdf" download>Development documentation &#10515; (PDF) </a></p>
+
+    </div>
+  </dialog>
+
+
+  <dialog class="portfolio-modal" id="struct-anal-final">
+    <button class="modal-close" commandfor="struct-anal-final" command="close" aria-label="Close">
+      &times;
+    </button>
+
+    <div class="modal-content">
+      <h2>ENGN 1300 Final Project</h2>
+
+      <img src="assets/portfolio/struct-anal-final/animationConsistent.gif">
+
+      <p>For my structural analysis course final project, I implemented a dynamic numerical solver. The problem I modeled was a suspension bridge subject to an earthquake load. </p>
+      <p>Both truss and beam elements were included. The solver had an option of using a consistent or lumped mass matrix, and used a generalized-alpha time integration scheme. Although not fully used, I also included capacity for element-state recovery, pre-loading, and temperature dependent behavior. </p>
+
+      <img src="assets/portfolio/struct-anal-final/struct-anal-fig-1.png">
+
+      <p><a href="https://github.com/danielnhu/ENGN-1300-final-project/tree/main" target="_blank" rel="noopener noreferrer">Source code</a></p>
+    </div>
+  </dialog>
+
+  <dialog class="portfolio-modal" id="steering-rack-mount">
+    <button class="modal-close" commandfor="steering-rack-mount" command="close" aria-label="Close">
+      &times;
+    </button>
+
+    <div class="modal-content">
+      <h2>Steering Rack Mount</h2>
+
+      <p>My design for optimizing the steering rack mount on the 2025 iteration of the Brown Formula Racing car. I collaborated with five other members in the steering subsystem to reach a design that worked. This served as an introductory CAD and FEA project. </p> 
+      
+      <div class="img-row" style="--row-height: 25vw;">
+        <img src="assets/portfolio/steering-rack-mount/steering-rack-mount-figA.png">
+        <img src="assets/portfolio/steering-rack-mount/steering-rack-mount-figB.png">
+      </div>
+      
+      <p>The geometry was designed in SolidWorks. Chassis, steering rack, and bolt hole size were unchanged to remain compatible. A simple ANSYS mechanical analysis was conducted with worst-case driver and wheel feedback loads. Bolts were modeled as solid beam connections.</p>
+      <p>Factor of safety: 2.92. Weight reduction: 42%. </p>
+
+      <div class="two-col">
+        <img src="assets/portfolio/steering-rack-mount/ANSYS-preview-fig1.png">
+        <img src="assets/portfolio/steering-rack-mount/ANSYS-preview-fig2.png">
+      </div>
+
+      <p><a href="assets/portfolio/steering-rack-mount/steering-rack-mount-drawing.pdf" download>Manufacturing drawings &#10515; (PDF)</a></p>
+      <p><a href="assets/portfolio/steering-rack-mount/steering-rack-mount-model.zip" download>Original model files &#10515; (ZIP)</a></p>
+    </div>
+  </dialog>
+
+  <dialog class="portfolio-modal" id="sample-project">
+    <button class="modal-close" commandfor="sample-project" command="close" aria-label="Close">
+      &times;
+    </button>
+
+    <div class="modal-content">
+      <h2>text goes here.</h2>
+
+      <p>More text. Maybe an image.</p>
+
+      <img src="assets/images/profile-1x1.jpg">
+    </div>
+  </dialog>
+
+  <footer>
+    <a href="mailto:danielnhu.us@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/danielnhu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://github.com/danielnhu" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </footer>
+</body>
+</html>
