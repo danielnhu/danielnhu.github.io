@@ -304,6 +304,10 @@ main p {
     margin-inline: 10vw;
 }
 
+li span {
+    font-weight: 600;
+}
+
 .gallery {
     display: flex;
     flex-direction: column;
